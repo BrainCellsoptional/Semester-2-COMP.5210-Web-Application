@@ -1,0 +1,44 @@
+[
+    {
+        "index": 1,
+        "item": "SCP-001",
+        "class": "Keter",
+        "image":"images/scp-001.jpg",
+        "sumary": "GENERAL NOTICE 001-Alpha: In order to prevent knowledge of SCP-001 from being leaked, several/no false SCP-001 files have been created alongside the true file/files. All files concerning the nature of SCP-001, including the decoy/decoys, are protected by a memetic kill agent designed to immediately cause cardiac arrest in any nonauthorized personnel attempting to access the file. Revealing the true nature/natures of SCP-001 to the general public is cause for execution, except as required under ████-███-██████."
+    },
+    {
+        "index": 2,
+        "item": "SCP-002",
+        "class": "Euclid",
+        "image":"images/scp-002.jpg",
+        "sumary": "SCP-002 is a fleshy, tumor-like mass containing an interior resembling a small, low-rent apartment. The furnishings inside—such as chairs, lamps, and rugs—are made of human biological material like bone and hair, each with distinct DNA. The object appears to convert living humans into furniture, as it does not respond to animals or corpses. It has been linked to the disappearance of seven personnel and has gradually 'decorated' itself with various items, including books, toys, and electronics.To contain SCP-002, it must remain connected to a power supply to stay in an inactive 'recharging' state. In the event of a power failure, the area is to be sealed and evacuated, and strobing X-ray and UV light used before reestablishing power. The containment zone must be under negative air pressure, and personnel must work in pairs within 20 meters, maintaining physical contact to counter its perception-altering effects. Only Level 3 personnel are permitted near SCP-002 without special Level 4 approval, and any authorized command staff must undergo strict escort, clearance suspension, and post-contact quarantine."
+    },
+    {
+        "index": 3,
+        "item": "SCP-003",
+        "class": "Euclid",
+        "image":"images/scp-003.jpg",
+        "sumary": "SCP-003 consists of two components: SCP-003-1, a sentient structure made of chitin, hair, and nails resembling a prehistoric motherboard; and SCP-003-2, a stone tablet with glowing runes and an internal, anomalous computer system likely designed to contain SCP-003-1. SCP-003-1 activates and begins exponential growth when temperatures drop below 35°C, converting surrounding inorganic and organic matter to sustain itself. If it contacts living organisms, it adapts its form and attempts to communicate, often forming humanoid structures. SCP-003-2 counters this by emitting radiation and heat to inhibit growth. The containment strategy centers on maintaining a temperature above 100°C and preventing all contact with complex living organisms.SCP-003-1 has demonstrated increasingly complex behavior during breaches, including communication attempts and biological restructuring. Notably, during one containment failure, it formed a female humanoid body and interacted with personnel before being neutralized by restoring high temperatures. The entity is linked to other anomalous SCPs and may be tied to potential reality-altering events. Several addenda detail failed containment, M03-Gloria research interactions, and personnel and leadership consequences, including the removal of an O5 Council member. Current protocols forbid experimentation and require constant thermal regulation and isolation from biological complexity."
+    },
+    {
+        "index": 4,
+        "item": "SCP-004",
+        "class": "Euclid",
+        "image":"images/scp-004.jpg",
+        "sumary": "SCP-004 consists of an old wooden door (SCP-004-1) and twelve steel keys (SCP-004-2 through SCP-004-13), each unlocking anomalous and often dangerous dimensions or realities when used on the door. Most keys cause extreme spatial or temporal dismemberment to those who enter, with some victims’ remains appearing decades later, perfectly preserved. Only two keys—SCP-004-7 and SCP-004-12—have allowed test subjects to return alive, though those using SCP-004-12 typically suffer severe mental breakdowns, often resulting in catatonia or self-harm. The area beyond SCP-004-1 is impossibly vast, and the door itself leads to dimensions with radically different physical laws. These realities also contain time anomalies, with subjects reporting time loss or experiencing events inconsistent with real-world timelines. Site-62, a fully operational research and containment facility, has been constructed inside SCP-004-1 and now houses critical SCPs and Foundation data. The area is under heavy security, with extreme protocols to prevent key misuse or off-site removal. SCP-004 also includes a wooden box (SCP-004-14), found later in a factory office, which has an interior space five times larger than its outer dimensions and makes anything inside vanish permanently when locked. Temporal anomalies, mass disappearances, and disturbing mental effects tied to specific keys have led to a halt in general testing, with focus shifting to survivability in alternate dimensions and the possibility that the keys may unlock more than SCP-004-1. Incidents during power outages suggest the presence of unknown entities inhabiting the anomalous space."
+    },
+    {
+        "index": 5,
+        "item": "SCP-005",
+        "class": "Safe",
+        "image":"images/scp-005.1.jpg",
+        "sumary": "SCP-005 is an ornate key resembling those from the 1920s, with the anomalous ability to unlock virtually any lock—mechanical or digital—without damage. Originally discovered after a civilian used it to infiltrate a high-security facility, SCP-005 has since been strictly contained. While it poses no direct danger, its function necessitates high-level clearance for handling; at least one Level 4 staff member must approve any use or removal. It may be temporarily used to bypass security systems under strict supervision, but trivial use (e.g., vending machines or personal lockers) is strictly forbidden, and unauthorized removal from the site is grounds for termination. Interestingly, SCP-005’s ability can be partially thwarted when the locking mechanism is heavily disguised—if a user does not consciously recognize the object as a lock, SCP-005 often fails to unlock it. This has led researchers to tentatively classify the key as 'sentient', suggesting some level of cognitive interaction with its environment. Further testing is ongoing to determine the extent of this apparent awareness, though current findings suggest SCP-005 can still access nearly all conventional locking mechanisms if their function is understood."
+    },
+    {
+        "index": 6,
+        "item": "SCP-006",
+        "class": "Euclid",
+        "image":"images/scp-006.jpg",
+        "sumary": "SCP-006 is a small spring located 60 km west of Astrakhan, Russia, which has been under Foundation control since 1991. The liquid emitted by the spring was first identified in 1902 as simple mineral water but possesses extraordinary regenerative properties. When ingested, it causes rapid cellular repair, heightened immune system activity, and enhanced DNA regeneration. The liquid can even neutralize bacterial and viral agents, though it does not affect all species equally. While the spring itself poses no immediate danger, the properties of its liquid are highly potent and dangerous, warranting strict containment protocols to prevent misuse and hide knowledge of its effects from personnel. Due to the powerful and potentially harmful effects of SCP-006, specific containment procedures are in place. Personnel interacting with the spring or its liquid must wear modified Class VI BNC suits and undergo careful monitoring to prevent exposure. The liquid must only be collected with high-level clearance and transferred in specially sealed containers, always under armed guard. In the event of contamination, affected individuals are to be terminated via incineration. All interactions are carefully controlled, and personnel are misled into believing the liquid is highly toxic, reinforcing the secrecy surrounding SCP-006’s true properties."
+    }    
+]
